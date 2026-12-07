@@ -14,7 +14,19 @@ You can download any older version from [our website here](https://sleep.urbandr
 ---
 
 
-## Latest version 20261006
+## Latest version 20261125
+
+
+* Fix for recording error stopping recording for the rest of tracking
+* Menu drawer, shortcut card, settings design tweaks
+* Status bar startup animation
+* Fix in wake up check
+* Fixes graph edit screen in landscape
+* Experimental support for Bedside radio tracker
+
+
+## 20261006
+
 * Fix for audio ads in free version
 * Experimental alpha version of SleepSync service
 * Automatic reconnect for Polar SDK

@@ -41,7 +41,7 @@ tags:
 | **Google** | Pixel Watch 1, 2, 3 | ↝ ❤ | [YES](https://play.google.com/store/apps/details?id=com.urbandroid.sleep) | [Wear OS](/devices/wearos.html) | SpO2 and HRV data is currently restricted by Google for 3rd party apps. |
 | **Polar** | H10, OH1, Vantage, Pacer, Ignite | ❤ 💟 | NO | [Wearables](/devices/wearables.html) | High-precision tracking via [Polar BT](https://sleep.urbandroid.org/polar-sleep-tracking) or [Polar SDK](https://github.com/polarofficial/polar-ble-sdk/blob/master/documentation/UsingSDKWithWatches.md). |
 | **Samsung** | Galaxy Watch 4 through 9 | ↝ ❤ | [YES](https://play.google.com/store/apps/details?id=com.urbandroid.sleep) | [One UI](/devices/one_ui.html) | SpO2 and HRV data is currently restricted by Google for 3rd party apps. |
-| **Xiaomi** | Mi Band 1 through 9 | ↝ ❤ | NO | [Notify](/devices/notify.html) / [Tools](/devices/tools.html) | Direct integration is not possible. |
+| **Xiaomi** | Mi Band 1 through 11 | ↝ ❤ | NO | [Notify](/devices/notify.html) / [Tools](/devices/tools.html) | Direct integration is not possible. |
 | **Amazfit** | Bip, GTS, GTR, T-Rex (most models) | ↝ ❤ | NO | [Notify](/devices/notify.html) / [Tools](/devices/tools.html) | Direct integration is not possible. |
 | **Huawei** | Watch 1, 2, 3, 4, GT series | ↝ ❤ | NO | [Health Connect](/services/health_connect.html) / [Notify](/devices/notify.html) | Direct integration is not possible. |
 | **Garmin** | All Connect IQ 2.0+ models | ↝ ❤ 💟 ◌ | [YES](https://apps.garmin.com/developer/64548d1b-768a-4b1c-a3db-6a073b7e2c09/apps) | [Garmin](/devices/garmin.html) | - |
