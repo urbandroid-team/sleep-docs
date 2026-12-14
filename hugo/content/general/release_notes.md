@@ -20,7 +20,7 @@ You can download any older version from [our website here](https://sleep.urbandr
 * Fix for recording error stopping recording for the rest of tracking
 * Menu drawer, shortcut card, settings design tweaks
 * Status bar startup animation
-* Fix in wake up check
+* Fix in Wake up check
 * Fixes graph edit screen in landscape
 * Experimental support for Bedside radio tracker
 
