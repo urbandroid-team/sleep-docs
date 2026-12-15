@@ -58,15 +58,27 @@ The **Regularity** chart measures consistency. A higher line indicates more irre
 
 ![Regularity Index (SRI)](/assets/images/charts/trend/charts_sri.png)
 
-This chart displays your **Sleep Regularity Index**. An SRI of 100% means your sleep/wake times were identical between consecutive days. Values above 80% are considered healthy. [Read more on SRI here](/sleep/chrono_jetlag#sri).
+This chart displays your **Sleep Regularity Index (SRI)** percentage over time. An SRI of 100% means your sleep and wake schedules were identical between consecutive days. Values above **80%** are considered healthy.
+
+* **X-Axis (Horizontal):** Dates / Time (chronological sleep tracking days).
+* **Y-Axis (Vertical):** SRI Index % (Sleep Regularity Index percentage for that night, from 0% to 100%).
+* **What it shows:**
+  * **Daily Values:** Your absolute sleep regularity percentage for each individual day.
+  * **Average Line (Ø / Average):** Your running/cumulative average SRI over the selected timeframe.
+* **Purpose:** Gives you a clear view of your overall schedule consistency over weeks or months, helping you identify sleep pattern shifts and reduce social jetlag. [Read more on Sleep Regularity here](/sleep_results/chrono_jetlag#sri).
 
 ### Regularity Index (+/-) <a id="chart_sri_dif"></a>
 
 ![Regularity Index (+/-)](/assets/images/charts/trend/chart_sri_dif.png)
 
-Shows the fluctuation of your SRI compared to your long-term average.
-*   **Blue Columns:** Increase in regularity.
-*   **Red Columns:** Decrease in regularity.
+This chart tracks daily changes in your sleep regularity from one day to the next.
+
+* **X-Axis (Horizontal):** Dates / Time (day-to-day schedule transitions).
+* **Y-Axis (Vertical):** Change in SRI Percentage Points (ranging from -60% to +60%).
+* **What it shows:**
+  * **(+) Positive Values (Green / Theme Color):** Plotted when your sleep schedule became more regular compared to the previous day (SRI<sub>today</sub> > SRI<sub>yesterday</sub>).
+  * **(-) Negative Values (Red):** Plotted when your sleep schedule became less regular or shifted out of sync compared to the previous day (SRI<sub>today</sub> < SRI<sub>yesterday</sub>).
+* **Purpose:** Visualizes day-to-day schedule stability and disruptions, such as large negative dips when staying up late on weekends, and positive recoveries when getting back into your regular routine.
 
 ### Deep Sleep %
 
