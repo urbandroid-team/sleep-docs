@@ -14,7 +14,20 @@ You can download any older version from [our website here](https://sleep.urbandr
 ---
 
 
-## Latest version 20261125
+## Latest version 20261206
+
+* Fixes in Spotify authentication
+* New Piano CAPTCHA and Art Puzzle CAPTCHA
+
+
+## 20261201
+
+* New Jetpack Sheep CAPTCHA
+* Redesigned Maze CAPTCHA
+* Philips HUE V2 Bridge support
+* Translation of the Wear OS app
+
+## 20261125
 
 
 * Fix for recording error stopping recording for the rest of tracking
