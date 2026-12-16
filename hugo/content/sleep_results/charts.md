@@ -74,7 +74,7 @@ This chart displays your **Sleep Regularity Index (SRI)** percentage over time. 
 This chart tracks daily changes in your sleep regularity from one day to the next.
 
 * **X-Axis (Horizontal):** Dates / Time (day-to-day schedule transitions).
-* **Y-Axis (Vertical):** Change in SRI Percentage Points (ranging from -60% to +60%).
+* **Y-Axis (Vertical):** Change in SRI Percentage Points.
 * **What it shows:**
   * **(+) Positive Values (Green / Theme Color):** Plotted when your sleep schedule became more regular compared to the previous day (SRI<sub>today</sub> > SRI<sub>yesterday</sub>).
   * **(-) Negative Values (Red):** Plotted when your sleep schedule became less regular or shifted out of sync compared to the previous day (SRI<sub>today</sub> < SRI<sub>yesterday</sub>).
